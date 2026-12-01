@@ -40,6 +40,9 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  /* Números alineados y del mismo alto que las mayúsculas */
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
 }
 
 img { display: block; max-width: 100%; }
@@ -624,8 +627,13 @@ svg { display: block; }
   letter-spacing: .14em;
   text-transform: uppercase;
   color: #1c1917;
-  font-variant-numeric: lining-nums;
-  font-feature-settings: "lnum" 1;
+}
+
+.confirmar__puntualidad {
+  margin: -12px 0 28px;
+  font-size: 19px;
+  font-style: italic;
+  color: var(--texto);
 }
 
 .confirmar__aviso {

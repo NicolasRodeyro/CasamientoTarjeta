@@ -82,6 +82,7 @@ window.INVITACION = {
 
     confirmacionTitulo: "Confirmá tu asistencia",
     confirmacionTexto: "Tu confirmación nos ayuda a preparar todo. Es un solo toque.",
+    puntualidadTexto: "Se ruega puntualidad",
 
     cierre: "Te esperamos para celebrar juntos",
   },
