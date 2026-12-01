@@ -49,7 +49,7 @@ window.INVITACION = {
     mensaje: "¡Hola! Confirmo mi asistencia al aniversario de Sil y José!",
     // Opcional: fecha límite para confirmar, escrita como se va a leer.
     // Ej: "10 de enero". Si queda vacío, no se muestra.
-    fechaLimite: "6 de enero de 2027",
+    fechaLimite: "15 de diciembre",
   },
 
   musica: {
@@ -77,7 +77,7 @@ window.INVITACION = {
 
     dressCodeEtiqueta: "Dress code",
     dressCodeTitulo: "Vestimenta",
-    dressCodeValor: "Elegante",
+    dressCodeValor: "Elegante sport",
     dressCodeTexto: "Vení con tu mejor look para celebrar con nosotros.",
 
     confirmacionTitulo: "Confirmá tu asistencia",
