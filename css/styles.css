@@ -381,8 +381,8 @@ svg { display: block; }
   transition: background-color .3s, color .3s;
 }
 .btn:hover { background: var(--dorado-oscuro); border-color: var(--dorado-oscuro); }
-.btn--ghost { background: transparent; color: var(--dorado-oscuro); }
-.btn--ghost:hover { background: var(--dorado); color: var(--blanco); }
+.btn--ghost { background: var(--dorado); color: var(--blanco); }
+.btn--ghost:hover { background: var(--dorado-oscuro); border-color: var(--dorado-oscuro); color: var(--blanco); }
 
 /* ---------- Footer ---------- */
 
@@ -601,11 +601,11 @@ svg { display: block; }
   min-height: 64px;
   margin: 8px auto 0;
   padding: 16px 24px;
-  background: var(--crema);
+  background: var(--dorado);
   border: 1px solid var(--dorado);
   outline: 1px solid rgba(176, 138, 82, .35);
   outline-offset: 5px;
-  color: var(--dorado-oscuro);
+  color: var(--blanco);
   font-family: var(--font-serif);
   font-size: 17px;
   font-weight: 600;
@@ -616,7 +616,7 @@ svg { display: block; }
   transition: background-color .3s, color .3s, transform .2s;
 }
 .btn-confirmar svg { width: 24px; height: 24px; flex: none; }
-.btn-confirmar:hover { background: var(--dorado); color: var(--blanco); }
+.btn-confirmar:hover { background: var(--dorado-oscuro); border-color: var(--dorado-oscuro); color: var(--blanco); }
 .btn-confirmar:active { transform: scale(.98); }
 
 .confirmar__texto { margin-bottom: 28px; }
