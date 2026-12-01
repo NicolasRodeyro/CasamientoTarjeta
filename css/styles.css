@@ -624,6 +624,8 @@ svg { display: block; }
   letter-spacing: .14em;
   text-transform: uppercase;
   color: #1c1917;
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
 }
 
 .confirmar__aviso {
