@@ -261,6 +261,13 @@ svg { display: block; }
   color: var(--texto-suave);
 }
 
+.fecha__puntualidad {
+  margin: 8px 0 0;
+  font-size: clamp(18px, 5vw, 22px);
+  font-style: italic;
+  color: var(--texto-suave);
+}
+
 .scroll-hint {
   position: absolute;
   bottom: 14px;
